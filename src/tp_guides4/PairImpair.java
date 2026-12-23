@@ -13,5 +13,12 @@ public class PairImpair {
     Scanner sc = new Scanner(System.in);
     
     System.out.println("Entrer un nombre:");
+    int nombre = sc.nextInt();
+    
+    if (nombre %2==0){
+    
+}
+    
+    
     
 }
